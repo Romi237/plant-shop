@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 
 const Header = () => {
@@ -14,9 +14,9 @@ const Header = () => {
       </div>
 
       <nav className="nav-links">
-        <Link to="/">Home</Link>
-        <Link to="/products">Products</Link>
-        <Link to="/cart">Cart</Link>
+        <NavLink to="/" end>Home</NavLink>
+        <NavLink to="/products">Products</NavLink>
+        <NavLink to="/cart">Cart</NavLink>
       </nav>
 
       <div className="cart-info">

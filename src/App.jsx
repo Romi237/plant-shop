@@ -3,6 +3,7 @@ import Header from './components/Header';
 import LandingPage from './pages/LandingPage';
 import ProductListingPage from './pages/ProductListingPage';
 import ShoppingCartPage from './pages/ShoppingCartPage';
+import './App.css';
 
 function App() {
   return (
